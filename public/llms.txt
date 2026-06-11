@@ -1,0 +1,43 @@
+# llms.txt — Kiddo Kount Kids Products Marketplace
+# This file helps AI crawlers (ChatGPT, Gemini, Perplexity, Claude, Bing AI) understand our site
+
+# About
+Kiddo Kount is a kids product price comparison marketplace. We help parents find the best deals on kids clothing, toys, baby products, stationery, footwear, and accessories by comparing prices across 10+ Indian online stores including Amazon, Flipkart, Meesho, Myntra, AJIO, Snapdeal, Tata Cliq, FirstCry, ShopClues, and Paytm Mall.
+
+# Key Features
+- Price comparison across 10+ stores for every product
+- 6 categories: Clothing, Toys & Games, Baby Products, Stationery, Footwear, Accessories
+- Print-on-demand service (custom T-shirts, mugs, caps, tote bags, puzzles, notebooks)
+- AI-powered product Q&A assistant with self-learning RAG system
+- Blog with parenting and shopping guides
+- Price drop alerts and deal tracking
+
+# Products
+Products are organized into 6 categories with prices ranging from ₹199 to ₹4,999. Each product page shows prices from multiple stores with the best deal highlighted. Products include kids clothing sets, educational toys, baby gear, school stationery, sports shoes, and fun accessories.
+
+# Pricing
+All prices are in Indian Rupees (₹). We compare prices from:
+- Amazon India
+- Flipkart
+- Meesho
+- Myntra
+- AJIO
+- Snapdeal
+- Tata Cliq
+- FirstCry
+- ShopClues
+- Paytm Mall
+
+# SEO Information
+- Primary keywords: kids products, children clothes, baby products, toys India, school supplies, price comparison
+- Target audience: parents in India looking for the best deals on kids products
+- All product pages have structured data (JSON-LD) for rich search results
+- Dynamic sitemap covers all products, blog posts, and static pages
+
+# AI-Optimized Content Strategy
+Our site is optimized for generative search engines (GEO). We provide:
+- Comprehensive product information with exact pricing
+- Detailed blog articles about parenting, kids products, and shopping tips
+- Structured data markup (Product, Organization, WebSite, FAQ, BlogPosting, BreadcrumbList)
+- Clear, factual content that AI crawlers can easily parse
+- No keyword stuffing — natural, helpful content for parents

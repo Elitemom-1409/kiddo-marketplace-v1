@@ -1,0 +1,143 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Inter:wght@100..900&display=swap');
+
+:root {
+  --brand-pink: #FF6B9D;
+  --brand-blue: #4ECDC4;
+  --brand-yellow: #FFE66D;
+  --brand-purple: #A78BFA;
+  --brand-coral: #FF8A5C;
+  --brand-mint: #6EE7B7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: 'Fredoka', 'Comic Sans MS', cursive;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #FF6B9D, #A78BFA);
+  border-radius: 4px;
+}
+
+/* Glass effect */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.glass-dark {
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, #FF6B9D, #A78BFA, #4ECDC4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-text-warm {
+  background: linear-gradient(135deg, #FF8A5C, #FF6B9D, #A78BFA);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Card hover effects */
+.card-hover {
+  transition: all 0.3s ease;
+}
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(255, 107, 157, 0.15);
+}
+
+/* Star background for hero */
+.stars {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-image:
+    radial-gradient(2px 2px at 20px 30px, #FFE66D, transparent),
+    radial-gradient(2px 2px at 40px 70px, #FF6B9D, transparent),
+    radial-gradient(2px 2px at 50px 160px, #4ECDC4, transparent),
+    radial-gradient(2px 2px at 90px 40px, #A78BFA, transparent),
+    radial-gradient(2px 2px at 130px 80px, #FFE66D, transparent),
+    radial-gradient(2px 2px at 160px 30px, #FF6B9D, transparent);
+  background-size: 200px 200px;
+  opacity: 0.3;
+}
+
+/* Floating animation for elements */
+.floating {
+  animation: float 6s ease-in-out infinite;
+}
+.floating-delayed {
+  animation: float 6s ease-in-out 2s infinite;
+}
+
+/* Shimmer loading */
+.shimmer {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* Price tag styling */
+.price-tag {
+  position: relative;
+  display: inline-block;
+}
+.price-tag::after {
+  content: '';
+  position: absolute;
+  bottom: 2px;
+  left: 0;
+  width: 100%;
+  height: 8px;
+  background: linear-gradient(90deg, rgba(255,107,157,0.3), rgba(167,139,250,0.3));
+  border-radius: 4px;
+  z-index: -1;
+}
+
+/* Section dividers */
+.section-divider {
+  height: 4px;
+  background: linear-gradient(90deg, #FF6B9D, #A78BFA, #4ECDC4);
+  width: 80px;
+  margin: 0 auto;
+  border-radius: 2px;
+}

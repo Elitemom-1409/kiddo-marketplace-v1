@@ -1,0 +1,16 @@
+# Cloudflare Pages Redirects
+# https://developers.cloudflare.com/pages/platform/redirects/
+
+# Redirect common misspellings
+/kids-products  /products  301
+/kids-clothing  /products?category=clothing  301
+/kids-toys  /products?category=toys  301
+/baby-products  /products?category=baby  301
+
+# SEO: redirect old paths
+/index.html  /  301
+/home  /  301
+
+# Print-on-demand redirects
+/custom-tshirt  /print-on-demand  301
+/custom-mug  /print-on-demand  301
